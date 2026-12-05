@@ -41,6 +41,6 @@ leaky.fit(Xtr_bad, ytr_bad)
 auc_bad = roc_auc_score(yte_bad, leaky.predict_proba(Xte_bad)[:, 1])
 
 with open("leakage_trap.log", "w", encoding="utf-8") as f:
-    f.write(f"ROC-AUC без утечки: {auc_ok:.4f}\\n")
-    f.write(f"ROC-AUC с утечкой: {auc_bad:.4f}\\n")
-    f.write(f"Разница: {auc_bad-auc_ok:+.4f}\\n")
+    f.write(f"ROC-AUC без утечки: {auc_ok:.4f}\n")
+    f.write(f"ROC-AUC с утечкой: {auc_bad:.4f}\n")
+    f.write(f"Разница: {auc_bad-auc_ok:+.4f}\n")
