@@ -7,7 +7,7 @@ from configs.lab2_config import Lab2Config
 cases = [
     {"chunk_size": 0},       # размер чанка не может быть 0
     {"test_size": 1.5},      # тестовая выборка не может быть больше 100%
-    {"contamination": -0.1}, # доля аномалий не может быть отрицательной
+    {"sgd_alpha": -0.1},    # alpha должна быть положительной
 ]
 
 with open("config_negative_test.log", "w", encoding="utf-8") as f:
@@ -18,5 +18,4 @@ with open("config_negative_test.log", "w", encoding="utf-8") as f:
         except ValidationError as e:
             error_msg = e.errors()[0]['msg']
             f.write(f"OK (Тест {i}): {case} отклонен. Ошибка: {error_msg}\n")
-            
-print("Лог негативных тестов создан: config_negative_test.log")
+
