@@ -11,4 +11,3 @@ class Lab2Config(BaseModel):
     bootstrap_samples: int = Field(default=500, gt=0)
     bootstrap_seed: int = Field(default=42, ge=0)
     experiment_name: str = "lab2_arrhythmia"
-    author: str = "baimushka"
