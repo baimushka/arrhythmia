@@ -76,10 +76,11 @@ def fit_preprocessor(path, train_normal_idx, cfg): # фит медиану/ср�
     scale=np.sqrt(var).astype(np.float32) # std
     return med,mean,scale # возвращаем статистики
 
-def transform(X, stats):
-    med,mean,scale=stats
-    X=np.where(np.isfinite(X),X,med)
-    return ((X-mean)/scale).astype(np.float32)
+def transform(X, stats, clip=10.0):
+    med, mean, scale = stats
+    X = np.where(np.isfinite(X), X, med)
+    Z = (X - mean) / scale
+    return np.clip(Z, -clip, clip).astype(np.float32)
 
 def load_selected(path, indices, cfg, stats):
     selected=set(indices.tolist()); pieces=[]
