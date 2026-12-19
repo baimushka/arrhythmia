@@ -1,0 +1,2 @@
+mode,cpu_device_max_abs_diff,tolerance,pass
+full,0.0,1e-05,True
