@@ -1,0 +1,3 @@
+chunk_size=0 | REJECTED | 1 validation error for Lab3Config
+epochs=0 | REJECTED | 1 validation error for Lab3Config
+device=invalid | REJECTED | 1 validation error for Lab3Config
