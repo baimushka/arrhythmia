@@ -25,7 +25,7 @@ class Lab3Config(BaseModel):  # модель конфигурации экспе
     device: str = "auto"  # устройство: auto/cpu/cuda
     deterministic: bool = True  # детерминированный режим
     experiment_name: str = "lab3_arrhythmia"  # имя эксперимента
-    mlflow_tracking_uri: str = "mlruns"  # URI для MLflow
+    mlflow_tracking_uri: str = "sqlite:///mlflow.db"  # URI для MLflow
 
     @model_validator(mode="after")  # валидатор после создания модели
     def check_paths_and_device(self):  # проверка корректности device
