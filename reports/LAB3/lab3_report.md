@@ -1,4 +1,3 @@
-%%writefile reports/LAB3/lab3_report.md
 # Лабораторная работа №3. Пайплайн DL-модели: полный датасет и чанки
 
 **Вариант:** 023 (Arrhythmia)  
@@ -47,11 +46,22 @@
 
 ## 5. Воспроизводимость
 
-Для каждого режима выполнен повторный прогон с тем же зерном:
+### 5.1. С фиксацией зерна (основной пайплайн)
+
+Для каждого режима (`full`, `chunk`) в `scripts/train_dl.py` выполнен повторный прогон с тем же зерном `random_seed=42` и детерминированными флагами:
 - `repeat_max_score_diff = 0.0`
 - `repeat_pass = True`
 
-Это подтверждает детерминированность при заданных флагах.
+### 5.2. Сравнение с фиксацией и без фиксации seed
+
+| experiment | max_score_difference | max_weight_difference | weights_differ |
+|---|---|---|---|
+| without_seed | 0.98322 | 0.577518 | True |
+| with_seed | 0.0 | 0.0 | False |
+
+Результат сохранён в `reports/LAB3/reproducibility_compare.csv` (объединение `reproducibility_negative_control.csv` и `reproducibility_positive_control.csv`).
+
+**Вывод:** фиксация случайного seed обеспечивает воспроизводимость обучения автоэнкодера; без неё результаты двух прогонов расходятся (расхождение прогнозов 0.983, весов 0.578), что демонстрирует необходимость фиксации зерна.
 
 ## 6. Негативные контроли
 
@@ -70,7 +80,7 @@
 
 ## 8. Сравнение с ML-моделью ЛР2
 
-Метрики ML-модели ЛР2 (`SGDClassifier`) взяты из `reports/LAB2/dl_metrics.csv`.
+Метрики ML-модели ЛР2 (`SGDClassifier`) взяты из `reports/LAB2/ml_metrics.csv`.
 
 | Модель | Режим | ROC-AUC | PR-AUC | Precision@20 | Precision | Recall | F1 | Время (с) | Пик RSS (МБ) |
 |---|---|---|---|---|---|---|---|---|---|
