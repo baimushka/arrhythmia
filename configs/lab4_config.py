@@ -15,4 +15,4 @@ class Lab4Config(BaseModel):
     shift_strength: float = Field(default=4.0, gt=0.0)
     outlier_strength: float = Field(default=12.0, gt=0.0)
     experiment_name: str = "lab4_arrhythmia_validator"
-    mlflow_tracking_uri: str = "sqlite:///mlflow.db"
+    mlflow_tracking_uri: str = "sqlite:////content/arrhythmia/mlflow.db"
