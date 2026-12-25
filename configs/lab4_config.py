@@ -9,9 +9,9 @@ class Lab4Config(BaseModel):
     chunk_size: int = Field(default=64, gt=0, le=1024)
     test_size: float = Field(default=0.2, gt=0.05, lt=0.5)
     random_seed: int = Field(default=42, ge=0)
-    distance_quantile: float = Field(default=0.95, gt=0.5, lt=1.0)
+    distance_quantile: float = Field(default=0.99, gt=0.5, lt=1.0)
     confidence_threshold: float = Field(default=0.55, gt=0.0, le=1.0)
-    covariance_regularization: float = Field(default=1e-5, gt=0.0)
+    covariance_regularization: float = Field(default=1e-3, gt=0.0)
     shift_strength: float = Field(default=4.0, gt=0.0)
     outlier_strength: float = Field(default=12.0, gt=0.0)
     experiment_name: str = "lab4_arrhythmia_validator"
