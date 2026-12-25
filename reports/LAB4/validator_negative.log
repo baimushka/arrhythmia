@@ -1,0 +1,9 @@
+mode,scenario,expected,actual_rejected,total,all_rejected
+full,mean_shift,REJECT,49,49,True
+full,unknown_category,REJECT,49,49,True
+full,outlier,REJECT,49,49,True
+full,label_flip,REJECT,49,49,True
+chunk,mean_shift,REJECT,49,49,True
+chunk,unknown_category,REJECT,49,49,True
+chunk,outlier,REJECT,49,49,True
+chunk,label_flip,REJECT,49,49,True
