@@ -1,0 +1,12 @@
+{
+  "mode": "similar",
+  "n_samples": 452,
+  "random_seed": 42,
+  "anomaly_fraction": 0.4579646017699115,
+  "mean_shift": 0.0,
+  "class_ratio_shift": 0.0,
+  "label_flip_fraction": 0.0,
+  "seasonality_strength": 0.0,
+  "output_path": "reports/LAB5/generated.csv",
+  "reference_params_path": "reports/LAB4/validator_params.npz"
+}
