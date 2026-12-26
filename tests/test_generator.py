@@ -86,3 +86,16 @@ def test_no_anomaly_and_all_anomaly_edges():
     all_anomaly = generate(cfg(n_samples=20, anomaly_fraction=1))
     assert no_anomaly.is_anomaly.sum() == 0
     assert all_anomaly.is_anomaly.sum() == 20
+
+
+def test_reproducibility_broken_when_seed_changes():
+    a = generate(cfg(n_samples=32, random_seed=11))
+    b = generate(cfg(n_samples=32, random_seed=12))
+    assert dataframe_sha256(a) != dataframe_sha256(b)
+
+
+def test_reproducibility_broken_when_data_corrupted():
+    a = generate(cfg(n_samples=32, random_seed=11))
+    corrupted = a.copy()
+    corrupted.iloc[0, 0] += 1e-6
+    assert dataframe_sha256(corrupted) != dataframe_sha256(a)

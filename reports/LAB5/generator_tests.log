@@ -2,9 +2,9 @@
 platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
 rootdir: /content/arrhythmia
 plugins: cov-7.1.0, langsmith-0.17.0, platformdirs-4.15.1, anyio-4.16.0, typeguard-4.7.0
-collected 13 items
+collected 15 items
 
-tests/test_generator.py .............                                    [100%]
+tests/test_generator.py ...............                                  [100%]
 
 ================================ tests coverage ================================
 _______________ coverage: platform linux, python 3.13.18-final-0 _______________
@@ -14,4 +14,4 @@ Name               Stmts   Miss  Cover   Missing
 src/generator.py      91      0   100%
 ------------------------------------------------
 TOTAL                 91      0   100%
-============================== 13 passed in 3.06s ==============================
+============================== 15 passed in 3.23s ==============================
