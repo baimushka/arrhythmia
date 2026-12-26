@@ -5,7 +5,6 @@ import numpy as np
 import pandas as pd
 from scipy.stats import ks_2samp
 
-
 def _load_reference(path: str | Path):
     # чтение npz как контекстный менеджер чтобы файл закрылся сам
     with np.load(path) as params:
@@ -21,6 +20,13 @@ def _load_reference(path: str | Path):
     cov += np.eye(len(mean)) * 1e-6
     return mean, cov, minimum, maximum
 
+def _clip_valid(x: np.ndarray, minimum: np.ndarray, maximum: np.ndarray) -> np.ndarray:
+    # клипуем только признаки с невырожденным диапазоном:
+    # у вырожденных min == max, и клип превратил бы гаусс в константу
+    valid = np.isfinite(minimum) & np.isfinite(maximum) & ((maximum - minimum) > 1e-3)
+    if valid.any():
+        x[:, valid] = np.clip(x[:, valid], minimum[valid], maximum[valid])
+    return x
 
 def _psi(reference: np.ndarray, sample: np.ndarray, bins: int = 10) -> float:
     # границы бинов по квантилям референса. isfinite отсекает nan/inf
@@ -37,7 +43,6 @@ def _psi(reference: np.ndarray, sample: np.ndarray, bins: int = 10) -> float:
     actual = np.clip(actual / max(actual.sum(), 1), 1e-6, None)
     return float(np.sum((actual - expected) * np.log(actual / expected)))
 
-
 def generate(config, reference_params_path: str | Path | None = None) -> pd.DataFrame:
     rng = np.random.default_rng(config.random_seed)
     n_features = 279
@@ -48,8 +53,8 @@ def generate(config, reference_params_path: str | Path | None = None) -> pd.Data
         n_features = len(mean)
         # method="eigh" устойчивее к почти-вырожденным ковариациям, чем svd
         x = rng.multivariate_normal(mean, cov, size=config.n_samples, method="eigh")
-        # обрезаем в наблюдаемые границы признаков
-        x = np.clip(x, minimum, maximum)
+        # обрезаем в наблюдаемые границы, но только там, где диапазон не вырожден
+        x = _clip_valid(x, minimum, maximum)
     else:
         params_path = reference_params_path or config.reference_params_path
         mean, cov, minimum, maximum = _load_reference(params_path)
@@ -57,8 +62,10 @@ def generate(config, reference_params_path: str | Path | None = None) -> pd.Data
         # если границы не заданы (nan/inf) строим их сами как mean +- 3 sigma
         low = np.where(np.isfinite(minimum), minimum, mean - 3 * np.sqrt(np.diag(cov)))
         high = np.where(np.isfinite(maximum), maximum, mean + 3 * np.sqrt(np.diag(cov)))
-        # span защищает от нулевого диапазона (uniform упал бы на low == high)
-        span = np.maximum(high - low, 1e-6)
+        # у вырожденных признаков low == high: расширяем до mean +- 3 sigma
+        degenerate = (high - low) <= 1e-3
+        low = np.where(degenerate, mean - 3 * np.sqrt(np.diag(cov)), low)
+        high = np.where(degenerate, mean + 3 * np.sqrt(np.diag(cov)), high)
         x = rng.uniform(low, high, size=(config.n_samples, n_features))
 
     # сдвиг доли классов суммируем с базовой долей и клипуем в [0, 1]
@@ -92,13 +99,14 @@ def generate(config, reference_params_path: str | Path | None = None) -> pd.Data
     result["is_anomaly"] = flags
     return result
 
-
 def compare_to_reference(sample: pd.DataFrame, reference_params_path: str | Path) -> pd.DataFrame:
     mean, cov, minimum, maximum = _load_reference(reference_params_path)
     # фиксированный seed (чтобы сравнение было воспроизводимым между запусками)
     rng = np.random.default_rng(2026)
     # референс не короче сэмпла и не меньше 1000 точек, иначе ks/psi шумные
     reference = rng.multivariate_normal(mean, cov, size=max(len(sample), 1000), method="eigh")
+    # клипуем референс теми же правилами, что и generate, иначе сравнение нечестное
+    reference = _clip_valid(reference, minimum, maximum)
     rows = []
     # только признаки, служебные колонки (is_anomaly) в сравнение не берём
     feature_cols = [c for c in sample.columns if c.startswith("feature_")]
@@ -116,12 +124,10 @@ def compare_to_reference(sample: pd.DataFrame, reference_params_path: str | Path
         })
     return pd.DataFrame(rows)
 
-
 def dataframe_sha256(frame: pd.DataFrame) -> str:
     # хэшируем csv-представление с фиксированной точностью
     payload = frame.to_csv(index=False, float_format="%.10g").encode("utf-8")
     return hashlib.sha256(payload).hexdigest()
-
 
 def save_generation(config, output_path: str | Path | None = None) -> tuple[pd.DataFrame, str]:
     frame = generate(config)
