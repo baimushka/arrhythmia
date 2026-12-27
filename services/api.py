@@ -6,11 +6,13 @@ from collections import deque
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
+from joblib import Parallel, delayed
+import os
 from configs.lab6_config import Lab6Config
 from services.model_registry import ModelRegistry
 from services.schemas import (PredictRequest, PredictResponse, VersionRequest,
                                HealthResponse, PromoteResponse, RollbackResponse,
-                               MetricsResponse, ModelsResponse)
+                               MetricsResponse, ModelsResponse, PredictBatchRequest, PredictBatchResponse)
 
 cfg = Lab6Config()
 Path(cfg.log_path).parent.mkdir(parents=True, exist_ok=True)
@@ -22,6 +24,7 @@ state_lock = threading.Lock()
 stats = {"requests": 0, "successful": 0, "errors": 0, "lost": 0, "latencies_ms": deque(maxlen=10000),
          "last_request_time": None}
 app = FastAPI(title="Arrhythmia anomaly service", version="1.0.0")
+BATCH_N_JOBS = min(2, os.cpu_count() or 1)
 
 @app.middleware("http")
 async def collect_metrics(request: Request, call_next):
@@ -57,6 +60,29 @@ def predict(payload: PredictRequest):
     logger.info("prediction version=%s anomaly=%s reconstruction_error=%.8f", version, anomaly, error)
     return PredictResponse(version=version, prediction=int(anomaly), is_anomaly=anomaly,
                            reconstruction_error=error, threshold=entry["threshold"], model_sha256=entry["sha256"])
+
+def _predict_one(features: list[float]):
+    version, entry = registry.snapshot()
+    error, anomaly = registry.predict(entry, features)
+    return PredictResponse(version=version, prediction=int(anomaly), is_anomaly=anomaly,
+                           reconstruction_error=error, threshold=entry["threshold"], model_sha256=entry["sha256"])
+
+@app.post("/predict/batch", response_model=PredictBatchResponse)
+def predict_batch(payload: PredictBatchRequest):
+    n_jobs = min(BATCH_N_JOBS, os.cpu_count() or 1, len(payload.items))
+    feature_rows = [item.features for item in payload.items]
+    try:
+        results = Parallel(n_jobs=n_jobs, prefer="threads")(
+            delayed(_predict_one)(features) for features in feature_rows
+        )
+    except Exception as exc:
+        # Отказ одного исполнителя не останавливает API: пакет повторяется последовательно.
+        logger.exception("batch_parallel_failed fallback=sequential")
+        try:
+            results = [_predict_one(features) for features in feature_rows]
+        except Exception as fallback_exc:
+            raise HTTPException(status_code=503, detail=f"Пакетная обработка не выполнена: {fallback_exc}") from fallback_exc
+    return PredictBatchResponse(predictions=results, count=len(results), n_jobs=n_jobs)
 
 @app.get("/metrics", response_model=MetricsResponse)
 def metrics():
