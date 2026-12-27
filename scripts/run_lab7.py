@@ -20,7 +20,7 @@ def main():
     reference_raw = generate(ref_cfg)
     client = TestClient(api.app)
     items = [{"features": row} for row in reference_raw[FEATURES].to_numpy(dtype=float).tolist()]
-    # Прогрев пакетного API.
+    # прогрев пакетного API
     for _ in range(cfg.benchmark_warmup):
         response = client.post("/predict/batch", json={"items": items[:cfg.batch_size]})
         response.raise_for_status()
@@ -44,7 +44,7 @@ def main():
         latency_p95_ms=("latency_per_request_ms", lambda x: float(np.percentile(x,95))),
         throughput_mean_rps=("throughput_rps","mean"),
         repeats=("repeat","count")).reset_index()
-    # Получаем эталонные ошибки реконструкции и предсказания.
+    # получаем эталонные ошибки реконструкции и предсказания
     def score(frame):
         scores=[]
         for row in frame[FEATURES].to_numpy(dtype=float):
