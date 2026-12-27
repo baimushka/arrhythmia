@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/arrhythmia
+plugins: langsmith-0.17.0, platformdirs-4.15.1, anyio-4.16.0, typeguard-4.7.0
+collecting ... collected 8 items
+
+tests/test_lab6_service.py::test_contract_valid_predict PASSED           [ 12%]
+tests/test_lab6_service.py::test_contract_bad_inputs_422 PASSED          [ 25%]
+tests/test_lab6_service.py::test_health_metrics_models PASSED            [ 37%]
+tests/test_lab6_service.py::test_promote_and_rollback PASSED             [ 50%]
+tests/test_lab6_service.py::test_bad_model_hash_rejected PASSED          [ 62%]
+tests/test_lab6_service.py::test_monitor_service PASSED                  [ 75%]
+tests/test_lab6_service.py::test_100_requests_per_address PASSED         [ 87%]
+tests/test_lab6_service.py::test_switching_under_concurrent_load PASSED  [100%]
+
+============================== 8 passed in 23.41s ==============================

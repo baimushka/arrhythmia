@@ -1,0 +1,48 @@
+{
+  "active_version": "ae_full",
+  "previous_version": null,
+  "versions": [
+    {
+      "version": "ae_full",
+      "path": "reports/LAB6/models/autoencoder_full.pt",
+      "sha256": "49ad7d45c26f9a320f63b8f9c7f7d6da2fa603e2db6199e3a152da9b95592e41",
+      "metrics": {
+        "pr_auc": 0.740772,
+        "roc_auc": 0.739067,
+        "precision_at_20": 0.75
+      },
+      "status": "рабочая",
+      "threshold": 1.587825459241867,
+      "mode": "full"
+    },
+    {
+      "version": "ae_chunk",
+      "path": "reports/LAB6/models/autoencoder_chunk.pt",
+      "sha256": "2fe6edab8edb82c053d220395d9d7e8232c980cb2c5d088085105a68f938c814",
+      "metrics": {
+        "pr_auc": 0.735743,
+        "roc_auc": 0.734694,
+        "precision_at_20": 0.75
+      },
+      "status": "пробная",
+      "threshold": 1.575793272256851,
+      "mode": "chunk"
+    }
+  ],
+  "history": [
+    {
+      "time": "2026-12-27T16:45:54.722080+00:00",
+      "action": "инициализация",
+      "version": "ae_full",
+      "previous_version": null,
+      "reason": "исходная рабочая версия"
+    },
+    {
+      "time": "2026-12-27T16:45:54.722108+00:00",
+      "action": "регистрация",
+      "version": "ae_chunk",
+      "previous_version": null,
+      "reason": "чекпоинт загружен и прошёл проверку SHA-256; статус пробная"
+    }
+  ]
+}
