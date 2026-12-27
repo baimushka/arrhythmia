@@ -1,0 +1,4 @@
+scenario,expected,actual,detected_window,detection_delay_rows,threshold,passed
+clean,NO_ALERT,NO_ALERT,,,0.3,True
+mean_shift,DRIFT,DRIFT,1.0,0.0,0.3,True
+class_ratio_shift,DRIFT,DRIFT,1.0,0.0,0.3,True

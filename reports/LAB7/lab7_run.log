@@ -1,0 +1,27 @@
+{
+  "evidently": {
+    "available": true,
+    "report": "reports/LAB7/evidently_report.html",
+    "library": "evidently"
+  },
+  "window_size": 100,
+  "window_step": 50,
+  "threshold": 0.3,
+  "false_alerts_clean": 0,
+  "benchmark_summary": [
+    {
+      "executors": 1,
+      "latency_mean_ms": 1.3234545788000105,
+      "latency_p95_ms": 2.9256852285998316,
+      "throughput_mean_rps": 1084.1937929032192,
+      "repeats": 5
+    },
+    {
+      "executors": 2,
+      "latency_mean_ms": 0.9844818949997716,
+      "latency_p95_ms": 1.081051479999769,
+      "throughput_mean_rps": 1019.5934130491445,
+      "repeats": 5
+    }
+  ]
+}

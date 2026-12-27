@@ -1,0 +1,12 @@
+{
+  "n_jobs": 2,
+  "batch_size": 32,
+  "benchmark_warmup": 2,
+  "benchmark_repeats": 5,
+  "window_size": 100,
+  "window_step": 50,
+  "drift_threshold": 0.3,
+  "reference_params_path": "reports/LAB4/validator_params.npz",
+  "output_dir": "reports/LAB7",
+  "random_seed": 42
+}

@@ -68,3 +68,13 @@ class ModelsResponse(BaseModel):
     active_version: str
     versions: list[ModelVersionResponse]
     history: list[dict]
+
+
+class PredictBatchRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    items: list[PredictRequest] = Field(min_length=1, max_length=10000)
+
+class PredictBatchResponse(BaseModel):
+    predictions: list[PredictResponse]
+    count: int
+    n_jobs: int
