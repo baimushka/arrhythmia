@@ -14,4 +14,4 @@ tests/test_lab6_service.py::test_monitor_service PASSED                  [ 75%]
 tests/test_lab6_service.py::test_100_requests_per_address PASSED         [ 87%]
 tests/test_lab6_service.py::test_switching_under_concurrent_load PASSED  [100%]
 
-============================== 8 passed in 23.41s ==============================
+============================== 8 passed in 21.80s ==============================
