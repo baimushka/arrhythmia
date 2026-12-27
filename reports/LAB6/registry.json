@@ -1,10 +1,10 @@
 {
   "active_version": "ae_full",
-  "previous_version": null,
+  "previous_version": "ae_full",
   "versions": [
     {
       "version": "ae_full",
-      "path": "reports/LAB6/models/autoencoder_full.pt",
+      "path": "/content/arrhythmia/reports/LAB6/models/autoencoder_full.pt",
       "sha256": "49ad7d45c26f9a320f63b8f9c7f7d6da2fa603e2db6199e3a152da9b95592e41",
       "metrics": {
         "pr_auc": 0.740772,
@@ -17,7 +17,7 @@
     },
     {
       "version": "ae_chunk",
-      "path": "reports/LAB6/models/autoencoder_chunk.pt",
+      "path": "/content/arrhythmia/reports/LAB6/models/autoencoder_chunk.pt",
       "sha256": "2fe6edab8edb82c053d220395d9d7e8232c980cb2c5d088085105a68f938c814",
       "metrics": {
         "pr_auc": 0.735743,
@@ -43,6 +43,1700 @@
       "version": "ae_chunk",
       "previous_version": null,
       "reason": "чекпоинт загружен и прошёл проверку SHA-256; статус пробная"
+    },
+    {
+      "time": "2026-12-27T17:35:28.317306+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:28.323389+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.339342+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.345670+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.351374+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.357251+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.363172+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.369357+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.374968+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.380982+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.386853+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.393444+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.399039+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.405068+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.410692+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.416357+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.422222+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.428379+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.434174+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.440264+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.447088+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.453293+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.459266+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.465553+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.471627+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.477976+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.484180+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.490025+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.495759+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.502396+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.508340+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.514183+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.519817+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.525807+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.531678+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.537715+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.543546+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.549279+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.556102+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.562041+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.567880+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.573600+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.579436+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.585691+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.591499+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.597371+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.603360+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.609930+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.615733+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.621994+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.627986+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.634006+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.639959+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.646219+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.652095+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.658265+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.665289+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.671192+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.677390+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.683132+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.689897+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.696371+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.702648+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.708961+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.715234+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.721954+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.728245+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.734347+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.740326+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.746189+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.752246+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.758369+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.764390+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.771145+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.778033+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.784273+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.790542+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.796710+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.802808+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.808785+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.815257+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.821920+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.828089+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.834985+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.841080+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.847774+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.853846+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.860190+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.866816+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.872832+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.879462+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.885736+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.892528+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.899087+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.905375+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.911710+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.917756+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.924054+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.930348+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.936835+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.943181+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.950041+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:31.956801+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.962587+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.968839+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.974785+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.980675+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.986376+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.992371+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:31.998280+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.005196+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.011550+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.017743+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.023756+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.029840+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.036044+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.041858+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.047877+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.054192+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.060904+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.067151+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.073658+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.079887+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.086047+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.092292+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.098137+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.103848+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.110179+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.116050+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.122420+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.128792+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.135132+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.141540+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.147750+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.153829+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.160080+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.166008+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.173398+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.179881+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.186683+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.192819+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.199697+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.205958+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.212114+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.218296+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.224461+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.230521+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.236568+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.242484+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.248715+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.254569+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.260595+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.266880+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.272709+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.279056+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.285709+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.292598+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.299200+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.306467+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.313434+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.319762+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.325987+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.332346+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.338489+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.344773+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.350725+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.356748+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.362706+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.368562+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.374256+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.380026+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.386038+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.392090+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.398714+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.404537+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.410819+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.416837+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.422593+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.428556+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.434773+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.440780+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.446968+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.453048+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.459172+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.465251+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.471157+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.477424+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.483521+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.490365+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.497295+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.503879+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.511285+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.518222+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.524908+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.530992+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.537051+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.543061+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.548836+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.555189+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.561266+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.567306+00:00",
+      "action": "rollback",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:32.573444+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.812421+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.838938+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.846017+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.852382+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.859483+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.865675+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.872485+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.878504+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.884923+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.890920+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.897285+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.903589+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.911695+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.917699+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.924043+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.930025+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.936375+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.942821+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.949576+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.955895+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.962592+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.968980+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.975675+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.982025+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:47.989818+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:47.996068+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:48.003160+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:48.010615+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:48.020045+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:48.026692+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:48.033801+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:48.040264+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:48.047586+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:48.054208+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:48.062117+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:48.068639+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:48.075331+00:00",
+      "action": "promote",
+      "version": "ae_chunk",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:48.081654+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_chunk",
+      "reason": "возврат к предыдущей рабочей версии"
+    },
+    {
+      "time": "2026-12-27T17:35:48.088252+00:00",
+      "action": "promote",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "перевод пробной версии на 100% трафика"
+    },
+    {
+      "time": "2026-12-27T17:35:48.094523+00:00",
+      "action": "rollback",
+      "version": "ae_full",
+      "previous_version": "ae_full",
+      "reason": "возврат к предыдущей рабочей версии"
     }
   ]
 }
